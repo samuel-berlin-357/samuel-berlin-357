@@ -113,6 +113,7 @@ def info(s, today):
         [],
         title('- Contact'),
         kv('Email', 'berlin.117@osu.edu'),
+        kv('Website', 'samuelberlin.dev'),
         kv('LinkedIn', 'samuel-berlin'),
         kv('GitHub', 'samuel-berlin-357'),
         [],

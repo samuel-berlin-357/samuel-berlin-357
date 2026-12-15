@@ -1,62 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1112px" height="496px" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" xml:space="preserve">
+<svg xmlns="http://www.w3.org/2000/svg" width="1126px" height="515px" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" xml:space="preserve">
 <style>.fg{fill:#c9d1d9} .key{fill:#d2a8ff} .value{fill:#a5d6ff} .cc{fill:#616e7f} .add{fill:#3fb950} .dele{fill:#f85149} text,tspan{white-space:pre}</style>
-<rect width="1112px" height="496px" fill="#161b22" rx="15"/>
-<text class="fg" font-size="11.538461538461538px">
-<tspan x="20" y="31.53846153846154">                    ###%</tspan>
-<tspan x="20" y="45.78846153846154">                ####%%%%%%%%###</tspan>
-<tspan x="20" y="60.03846153846154">            ####%@@@@@@@%@%%%@%%</tspan>
-<tspan x="20" y="74.28846153846155">            #%%@@@@@@@@@@%%%@@@%#</tspan>
-<tspan x="20" y="88.53846153846155">           #%%@@@@@@@@@@@@@@@@@@%#</tspan>
-<tspan x="20" y="102.78846153846155">          ##%%@@@@@@@@@%%%%@%@@%%@#</tspan>
-<tspan x="20" y="117.03846153846155">          #%%%%@@@%%%%%%%%%%%%%%%%%#</tspan>
-<tspan x="20" y="131.28846153846155">          %%@%##%%*######%%%%%#%%@%##</tspan>
-<tspan x="20" y="145.53846153846155">           #%%+=***##*+##%%%##*%@%%</tspan>
-<tspan x="20" y="159.78846153846155">            %%===+**===*######*#@%</tspan>
-<tspan x="20" y="174.03846153846155">            %+=-:----=+***++++**#</tspan>
-<tspan x="20" y="188.28846153846155">             ===----==+***+++**#</tspan>
-<tspan x="20" y="202.53846153846155">              ==----=+*###*****</tspan>
-<tspan x="20" y="216.78846153846155">              +===*#**+#%%#****</tspan>
-<tspan x="20" y="231.03846153846155">               ++=++++***#***#</tspan>
-<tspan x="20" y="245.28846153846155">                ++++++****#*##</tspan>
-<tspan x="20" y="259.53846153846155">               =+++***###%%###%#*</tspan>
-<tspan x="20" y="273.78846153846155">              +#*+++#@@@%#####%%#*</tspan>
-<tspan x="20" y="288.03846153846155">         +++=+#%++++++**######%%++*</tspan>
-<tspan x="20" y="302.28846153846155">     *#***#==++=#++=+++==+**#%%++*****+</tspan>
-<tspan x="20" y="316.53846153846155">**+++*#+++=++==*-----:-:--=++++++**++++*++++++*</tspan>
-<tspan x="20" y="330.78846153846155">**+*##*#++++=++*=::::::::-=+*++++*++++++********</tspan>
-<tspan x="20" y="345.03846153846155">*+##****+#++=++++-:::::::-++++*++*+*#@%%##******</tspan>
-<tspan x="20" y="359.28846153846155">*##+***+**+#*++*=:::::--++++++*+*##%#***#****#**</tspan>
-<tspan x="20" y="373.53846153846155">##++**+*+*++#%*+*=:---=*++++**#%##*****#****##**</tspan>
-<tspan x="20" y="387.78846153846155">#*+**#*#***#*%****---+++*#%%%#********##****###*</tspan>
-<tspan x="20" y="402.03846153846155">*+++++=+**=*##**+#+=*##%%#***********##******###</tspan>
-<tspan x="20" y="416.28846153846155">*++****#****#***+######*************##*******%%#</tspan>
-<tspan x="20" y="430.53846153846155">#****************#%*#**************##********#%*</tspan>
-<tspan x="20" y="444.78846153846155">****************@%#**************###*********#%#</tspan>
-<tspan x="20" y="459.03846153846155">*********+****#@@%#**************##**********#%#</tspan>
-<tspan x="20" y="473.28846153846155">*************#@%%#*************####*********##%#</tspan>
+<rect width="1126px" height="515px" fill="#161b22" rx="15"/>
+<text class="fg" font-size="12.019230769230768px">
+<tspan x="20" y="32.01923076923077">                    ###%</tspan>
+<tspan x="20" y="46.86298076923077">                ####%%%%%%%%###</tspan>
+<tspan x="20" y="61.70673076923077">            ####%@@@@@@@%@%%%@%%</tspan>
+<tspan x="20" y="76.55048076923077">            #%%@@@@@@@@@@%%%@@@%#</tspan>
+<tspan x="20" y="91.39423076923077">           #%%@@@@@@@@@@@@@@@@@@%#</tspan>
+<tspan x="20" y="106.23798076923077">          ##%%@@@@@@@@@%%%%@%@@%%@#</tspan>
+<tspan x="20" y="121.08173076923077">          #%%%%@@@%%%%%%%%%%%%%%%%%#</tspan>
+<tspan x="20" y="135.92548076923077">          %%@%##%%*######%%%%%#%%@%##</tspan>
+<tspan x="20" y="150.76923076923077">           #%%+=***##*+##%%%##*%@%%</tspan>
+<tspan x="20" y="165.61298076923077">            %%===+**===*######*#@%</tspan>
+<tspan x="20" y="180.45673076923077">            %+=-:----=+***++++**#</tspan>
+<tspan x="20" y="195.30048076923077">             ===----==+***+++**#</tspan>
+<tspan x="20" y="210.14423076923077">              ==----=+*###*****</tspan>
+<tspan x="20" y="224.98798076923077">              +===*#**+#%%#****</tspan>
+<tspan x="20" y="239.83173076923077">               ++=++++***#***#</tspan>
+<tspan x="20" y="254.67548076923077">                ++++++****#*##</tspan>
+<tspan x="20" y="269.5192307692308">               =+++***###%%###%#*</tspan>
+<tspan x="20" y="284.3629807692308">              +#*+++#@@@%#####%%#*</tspan>
+<tspan x="20" y="299.2067307692308">         +++=+#%++++++**######%%++*</tspan>
+<tspan x="20" y="314.0504807692308">     *#***#==++=#++=+++==+**#%%++*****+</tspan>
+<tspan x="20" y="328.8942307692308">**+++*#+++=++==*-----:-:--=++++++**++++*++++++*</tspan>
+<tspan x="20" y="343.7379807692308">**+*##*#++++=++*=::::::::-=+*++++*++++++********</tspan>
+<tspan x="20" y="358.5817307692308">*+##****+#++=++++-:::::::-++++*++*+*#@%%##******</tspan>
+<tspan x="20" y="373.4254807692308">*##+***+**+#*++*=:::::--++++++*+*##%#***#****#**</tspan>
+<tspan x="20" y="388.2692307692308">##++**+*+*++#%*+*=:---=*++++**#%##*****#****##**</tspan>
+<tspan x="20" y="403.1129807692308">#*+**#*#***#*%****---+++*#%%%#********##****###*</tspan>
+<tspan x="20" y="417.9567307692308">*+++++=+**=*##**+#+=*##%%#***********##******###</tspan>
+<tspan x="20" y="432.8004807692308">*++****#****#***+######*************##*******%%#</tspan>
+<tspan x="20" y="447.6442307692308">#****************#%*#**************##********#%*</tspan>
+<tspan x="20" y="462.4879807692308">****************@%#**************###*********#%#</tspan>
+<tspan x="20" y="477.3317307692308">*********+****#@@%#**************##**********#%#</tspan>
+<tspan x="20" y="492.1754807692308">*************#@%%#*************####*********##%#</tspan>
 </text>
-<text x="380" y="36.0" font-size="16px"><tspan class="fg">samuel@berlin -——————————————————————————————————————————————————————————</tspan></text>
-<text x="380" y="55.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">OS</tspan><tspan class="fg">:</tspan><tspan class="cc"> .................................................. </tspan><tspan class="value">macOS Tahoe 26.5</tspan></text>
-<text x="380" y="74.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan class="fg">:</tspan><tspan class="cc"> ................................... </tspan><tspan class="value">20 years, 7 months, 21 days</tspan></text>
-<text x="380" y="93.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan class="fg">:</tspan><tspan class="cc"> .................................................. </tspan><tspan class="value">localhost:2006</tspan></text>
-<text x="380" y="112.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan><tspan class="fg">:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">Builder, Tinkerer, Side-Project Enjoyer</tspan></text>
-<text x="380" y="131.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Directory</tspan><tspan class="fg">:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">San Francisco, California</tspan></text>
-<text x="380" y="150.0" font-size="16px"><tspan class="cc">.</tspan></text>
-<text x="380" y="169.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Harnesses.Agentic</tspan><tspan class="fg">:</tspan><tspan class="cc"> ... </tspan><tspan class="value">Claude Code, Codex, Pi Coding Agent, Prime Agent</tspan></text>
-<text x="380" y="188.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Harnesses.IRL</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">Uggs, Baggy Pants, Henleys</tspan></text>
-<text x="380" y="207.0" font-size="16px"><tspan class="cc">.</tspan></text>
-<text x="380" y="226.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Building</tspan><tspan class="fg">:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">Personal site, dashboards, small tools</tspan></text>
-<text x="380" y="245.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Interests.Professional</tspan><tspan class="fg">:</tspan><tspan class="cc"> ..................... </tspan><tspan class="value">RL, Restructuring, Credit</tspan></text>
-<text x="380" y="264.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Interests.Sports</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............ </tspan><tspan class="value">Cleveland Cavaliers, Ohio State Football</tspan></text>
-<text x="380" y="283.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Interests.Personal</tspan><tspan class="fg">:</tspan><tspan class="cc"> . </tspan><tspan class="value">NBA 2K, Baking, Climbing, Clash Royale, Star Wars</tspan></text>
-<text x="380" y="302.0" font-size="16px"></text>
-<text x="380" y="321.0" font-size="16px"><tspan class="fg">- Contact -——————————————————————————————————————————————————————————————</tspan></text>
-<text x="380" y="340.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Email</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................. </tspan><tspan class="value">berlin.117@osu.edu</tspan></text>
-<text x="380" y="359.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................... </tspan><tspan class="value">samuel-berlin</tspan></text>
-<text x="380" y="378.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................. </tspan><tspan class="value">samuel-berlin-357</tspan></text>
-<text x="380" y="397.0" font-size="16px"></text>
-<text x="380" y="416.0" font-size="16px"><tspan class="fg">- GitHub Stats -—————————————————————————————————————————————————————————</tspan></text>
-<text x="380" y="435.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............. </tspan><tspan class="value">5 {Contributed: 5}</tspan><tspan class="fg"> | </tspan><tspan class="key">Stars</tspan><tspan class="fg">:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">0</tspan></text>
-<text x="380" y="454.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan><tspan class="fg">:</tspan><tspan class="cc"> .......................... </tspan><tspan class="value">120</tspan><tspan class="fg"> | </tspan><tspan class="key">Followers</tspan><tspan class="fg">:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">0</tspan></text>
-<text x="380" y="473.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan><tspan class="fg">:</tspan><tspan class="cc"> ................. </tspan><tspan class="value">42,000</tspan><tspan class="fg"> ( </tspan><tspan class="add">50,000++</tspan><tspan class="fg">, </tspan><tspan class="dele">8,000--</tspan><tspan class="fg"> )</tspan></text>
+<text x="394" y="36.0" font-size="16px"><tspan class="fg">samuel@berlin -——————————————————————————————————————————————————————————</tspan></text>
+<text x="394" y="55.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">OS</tspan><tspan class="fg">:</tspan><tspan class="cc"> .................................................. </tspan><tspan class="value">macOS Tahoe 26.5</tspan></text>
+<text x="394" y="74.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan class="fg">:</tspan><tspan class="cc"> ................................... </tspan><tspan class="value">20 years, 7 months, 21 days</tspan></text>
+<text x="394" y="93.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan class="fg">:</tspan><tspan class="cc"> .................................................. </tspan><tspan class="value">localhost:2006</tspan></text>
+<text x="394" y="112.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan><tspan class="fg">:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">Builder, Tinkerer, Side-Project Enjoyer</tspan></text>
+<text x="394" y="131.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Directory</tspan><tspan class="fg">:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">San Francisco, California</tspan></text>
+<text x="394" y="150.0" font-size="16px"><tspan class="cc">.</tspan></text>
+<text x="394" y="169.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Harnesses.Agentic</tspan><tspan class="fg">:</tspan><tspan class="cc"> ... </tspan><tspan class="value">Claude Code, Codex, Pi Coding Agent, Prime Agent</tspan></text>
+<text x="394" y="188.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Harnesses.IRL</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">Uggs, Baggy Pants, Henleys</tspan></text>
+<text x="394" y="207.0" font-size="16px"><tspan class="cc">.</tspan></text>
+<text x="394" y="226.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Building</tspan><tspan class="fg">:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">Personal site, dashboards, small tools</tspan></text>
+<text x="394" y="245.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Interests.Professional</tspan><tspan class="fg">:</tspan><tspan class="cc"> ..................... </tspan><tspan class="value">RL, Restructuring, Credit</tspan></text>
+<text x="394" y="264.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Interests.Sports</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............ </tspan><tspan class="value">Cleveland Cavaliers, Ohio State Football</tspan></text>
+<text x="394" y="283.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Interests.Personal</tspan><tspan class="fg">:</tspan><tspan class="cc"> . </tspan><tspan class="value">NBA 2K, Baking, Climbing, Clash Royale, Star Wars</tspan></text>
+<text x="394" y="302.0" font-size="16px"></text>
+<text x="394" y="321.0" font-size="16px"><tspan class="fg">- Contact -——————————————————————————————————————————————————————————————</tspan></text>
+<text x="394" y="340.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Email</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................. </tspan><tspan class="value">berlin.117@osu.edu</tspan></text>
+<text x="394" y="359.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Website</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................. </tspan><tspan class="value">samuelberlin.dev</tspan></text>
+<text x="394" y="378.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................... </tspan><tspan class="value">samuel-berlin</tspan></text>
+<text x="394" y="397.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................. </tspan><tspan class="value">samuel-berlin-357</tspan></text>
+<text x="394" y="416.0" font-size="16px"></text>
+<text x="394" y="435.0" font-size="16px"><tspan class="fg">- GitHub Stats -—————————————————————————————————————————————————————————</tspan></text>
+<text x="394" y="454.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............. </tspan><tspan class="value">5 {Contributed: 5}</tspan><tspan class="fg"> | </tspan><tspan class="key">Stars</tspan><tspan class="fg">:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">0</tspan></text>
+<text x="394" y="473.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan><tspan class="fg">:</tspan><tspan class="cc"> .......................... </tspan><tspan class="value">120</tspan><tspan class="fg"> | </tspan><tspan class="key">Followers</tspan><tspan class="fg">:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">0</tspan></text>
+<text x="394" y="492.0" font-size="16px"><tspan class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan><tspan class="fg">:</tspan><tspan class="cc"> ................. </tspan><tspan class="value">42,000</tspan><tspan class="fg"> ( </tspan><tspan class="add">50,000++</tspan><tspan class="fg">, </tspan><tspan class="dele">8,000--</tspan><tspan class="fg"> )</tspan></text>
 </svg>
