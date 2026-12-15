@@ -99,7 +99,7 @@ def info(s, today):
         title('samuel@berlin'),
         kv('OS', 'macOS Tahoe 26.5'),
         kv('Uptime', age(today)),
-        kv('Host', 'Personal Machine (off the clock)'),
+        kv('Host', 'localhost:2006'),
         kv('Kernel', 'Builder, Tinkerer, Side-Project Enjoyer'),
         kv('Directory', 'San Francisco, California'),
         [('.', 'cc')],
