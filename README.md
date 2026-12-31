@@ -3,8 +3,6 @@
   <img alt="samuel@berlin profile card" src="light_mode.svg">
 </picture>
 
-## GitHub stats
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=samuel-berlin-357&hide_border=true&theme=github-dark-blue" />
